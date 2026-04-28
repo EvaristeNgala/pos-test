@@ -1,38 +1,93 @@
-.App {
-  text-align: center;
+body{
+margin:0;
+background:#242424;
+font-family:Arial;
+color:white;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app{
+background:#242424;
+min-height:100vh;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* top bar */
+.topbar{
+height:60px;
+background:#2d2d2d;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 15px;
+font-size:22px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.left{
+display:flex;
+gap:20px;
+align-items:center;
 }
 
-.App-link {
-  color: #61dafb;
+.badge{
+border:1px solid #999;
+padding:3px 8px;
+font-size:16px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* green buttons */
+.actionBar{
+display:flex;
+margin:20px;
+}
+
+.greenBtn{
+flex:1;
+background:#dba40a;
+border:none;
+padding:28px;
+color:white;
+font-weight:bold;
+font-size:18px;
+}
+
+/* category row */
+.categoryBar{
+background:#2d2d2d;
+padding:18px;
+display:flex;
+justify-content:space-between;
+font-size:22px;
+margin:0 20px 20px;
+}
+
+/* product grid */
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:8px;
+padding:0 10px 30px;
+}
+
+.card{
+position:relative;
+height:170px;
+overflow:hidden;
+background:#555;
+cursor:pointer;
+}
+
+.card img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.overlay{
+position:absolute;
+bottom:0;
+left:0;
+right:0;
+background:rgba(160,160,160,.55);
+padding:8px;
+text-align:center;
+font-size:18px;
 }
